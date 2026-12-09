@@ -4,10 +4,11 @@
 
 ## Scoreboard
 
-- PRs submitted: 5 | Merged: 1/100
+- PRs submitted: 6 | Merged: 1/100
 - Day 1 (6 Dec 2026): [nitro #5220](https://github.com/nitrojs/nitro/pull/5220) (merged), [supabase #54703](https://github.com/supabase/supabase/pull/54703) (open)
 - Day 2 (7 Dec 2026): [supabase #54751](https://github.com/supabase/supabase/pull/54751) (open), [supabase #54752](https://github.com/supabase/supabase/pull/54752) (open)
 - Day 3 (8 Dec 2026): [pro-components #9825](https://github.com/ant-design/pro-components/pull/9825) (open)
+- Day 4 (9 Dec 2026): [node-llm #148](https://github.com/node-llm/node-llm/pull/148) (open)
 
 ## Backend track
 
@@ -18,3 +19,4 @@ TypeScript + Node.js/Express — basics to advanced. Projects: task-api → note
 - [Day 1](day-001.md) — 6 Dec 2026
 - [Day 2](day-002.md) — 7 Dec 2026
 - [Day 3](day-003.md) — 8 Dec 2026
+- [Day 4](day-004.md) — 9 Dec 2026
