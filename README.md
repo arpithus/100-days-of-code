@@ -4,12 +4,13 @@
 
 ## Scoreboard
 
-- PRs submitted: 7 | Merged: 1/100
+- PRs submitted: 9 | Merged: 2/100
 - Day 1 (6 Dec 2026): [nitro #5220](https://github.com/nitrojs/nitro/pull/5220) (merged), [supabase #54703](https://github.com/supabase/supabase/pull/54703) (open)
 - Day 2 (7 Dec 2026): [supabase #54751](https://github.com/supabase/supabase/pull/54751) (open), [supabase #54752](https://github.com/supabase/supabase/pull/54752) (open)
 - Day 3 (8 Dec 2026): [pro-components #9825](https://github.com/ant-design/pro-components/pull/9825) (open)
-- Day 4 (9 Dec 2026): [node-llm #148](https://github.com/node-llm/node-llm/pull/148) (open)
+- Day 4 (9 Dec 2026): [node-llm #148](https://github.com/node-llm/node-llm/pull/148) (merged)
 - Day 5 (10 Dec 2026): [postgres-meta #1187](https://github.com/supabase/postgres-meta/pull/1187) (open); drizzle-orm #6789 fix ready on branch (PR blocked: collaborators only)
+- Day 6 (11 Dec 2026): [nitro #5278](https://github.com/nitrojs/nitro/pull/5278) (open), [postgres-meta #1188](https://github.com/supabase/postgres-meta/pull/1188) (open)
 
 ## Backend track
 
@@ -22,3 +23,4 @@ TypeScript + Node.js/Express — basics to advanced. Projects: task-api → note
 - [Day 3](day-003.md) — 8 Dec 2026
 - [Day 4](day-004.md) — 9 Dec 2026
 - [Day 5](day-005.md) — 10 Dec 2026
+- [Day 6](day-006.md) — 11 Dec 2026
