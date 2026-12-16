@@ -4,7 +4,7 @@
 
 ## Scoreboard
 
-- PRs submitted: 15 | Merged: 4/100
+- PRs submitted: 16 | Merged: 4/100
 - Day 1 (6 Dec 2026): [nitro #5220](https://github.com/nitrojs/nitro/pull/5220) (merged), [supabase #54703](https://github.com/supabase/supabase/pull/54703) (open)
 - Day 2 (7 Dec 2026): [supabase #54751](https://github.com/supabase/supabase/pull/54751) (open), [supabase #54752](https://github.com/supabase/supabase/pull/54752) (open)
 - Day 3 (8 Dec 2026): [pro-components #9825](https://github.com/ant-design/pro-components/pull/9825) (merged)
@@ -13,8 +13,9 @@
 - Day 6 (11 Dec 2026): [nitro #5278](https://github.com/nitrojs/nitro/pull/5278) (merged), [postgres-meta #1188](https://github.com/supabase/postgres-meta/pull/1188) (open)
 - Day 7 (12 Dec 2026): [exsolve #92](https://github.com/unjs/exsolve/pull/92) (open), [serve-index #177](https://github.com/expressjs/serve-index/pull/177) (open); nitro #5278 merged 🎉
 - Day 8 (13 Dec 2026): [multer #1508](https://github.com/expressjs/multer/pull/1508) (open)
-- Day 9 (14 Dec 2026): [ocache #126](https://github.com/unjs/ocache/pull/126) (open), [mcp #720](https://github.com/supabase/mcp/pull/720) (open)
-- Day 10 (15 Dec 2026): [ocache #127](https://github.com/unjs/ocache/pull/127) (open); pro-components #9825 merged 
+- Day 9 (14 Dec 2026): [ocache #126](https://github.com/unjs/ocache/pull/126) (open), [mcp #720](https://github.com/supabase/mcp/pull/720) (closed)
+- Day 10 (15 Dec 2026): [ocache #127](https://github.com/unjs/ocache/pull/127) (open); pro-components #9825 merged
+- Day 11 (16 Dec 2026): [body-parser #804](https://github.com/expressjs/body-parser/pull/804) (open); mcp #720 closed unmerged 
 
 ## Backend track
 
@@ -32,3 +33,4 @@ TypeScript + Node.js/Express — basics to advanced. Projects: task-api → note
 - [Day 8](day-008.md) — 13 Dec 2026
 - [Day 9](day-009.md) — 14 Dec 2026
 - [Day 10](day-010.md) — 15 Dec 2026
+- [Day 11](day-011.md) — 16 Dec 2026
