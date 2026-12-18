@@ -4,7 +4,7 @@
 
 ## Scoreboard
 
-- PRs submitted: 18 | Merged: 5/100
+- PRs submitted: 20 | Merged: 5/100
 - Day 1 (6 Dec 2026): [nitro #5220](https://github.com/nitrojs/nitro/pull/5220) (merged), [supabase #54703](https://github.com/supabase/supabase/pull/54703) (open)
 - Day 2 (7 Dec 2026): [supabase #54751](https://github.com/supabase/supabase/pull/54751) (open), [supabase #54752](https://github.com/supabase/supabase/pull/54752) (open)
 - Day 3 (8 Dec 2026): [pro-components #9825](https://github.com/ant-design/pro-components/pull/9825) (merged)
@@ -17,6 +17,7 @@
 - Day 10 (15 Dec 2026): [ocache #127](https://github.com/unjs/ocache/pull/127) (closed); pro-components #9825 merged
 - Day 11 (16 Dec 2026): [body-parser #804](https://github.com/expressjs/body-parser/pull/804) (open); mcp #720 closed unmerged 
 - Day 12 (17 Dec 2026): [nuxt/content #3975](https://github.com/nuxt/content/pull/3975) (open), [honojs/middleware #2342](https://github.com/honojs/middleware/pull/2342) (open); ocache #126 merged 🎉, ocache #127 closed
+- Day 13 (18 Dec 2026): [fastify-http-proxy #512](https://github.com/fastify/fastify-http-proxy/pull/512) (open), [supabase/mcp #750](https://github.com/supabase/mcp/pull/750) (open); nuxt/content #3975 updated per reporter review
 
 ## Backend track
 
@@ -36,3 +37,4 @@ TypeScript + Node.js/Express — basics to advanced. Projects: task-api → note
 - [Day 10](day-010.md) — 15 Dec 2026
 - [Day 11](day-011.md) — 16 Dec 2026
 - [Day 12](day-012.md) — 17 Dec 2026
+- [Day 13](day-013.md) — 18 Dec 2026
