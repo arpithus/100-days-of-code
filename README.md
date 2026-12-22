@@ -4,7 +4,7 @@
 
 ## Scoreboard
 
-- PRs submitted: 29 | Merged: 7/100
+- PRs submitted: 31 | Merged: 8/100
 - Day 1 (6 Dec 2026): [nitro #5220](https://github.com/nitrojs/nitro/pull/5220) (merged), [supabase #54703](https://github.com/supabase/supabase/pull/54703) (open)
 - Day 2 (7 Dec 2026): [supabase #54751](https://github.com/supabase/supabase/pull/54751) (open), [supabase #54752](https://github.com/supabase/supabase/pull/54752) (open)
 - Day 3 (8 Dec 2026): [pro-components #9825](https://github.com/ant-design/pro-components/pull/9825) (merged)
@@ -18,9 +18,10 @@
 - Day 11 (16 Dec 2026): [body-parser #804](https://github.com/expressjs/body-parser/pull/804) (open); mcp #720 closed unmerged 
 - Day 12 (17 Dec 2026): [nuxt/content #3975](https://github.com/nuxt/content/pull/3975) (merged), [honojs/middleware #2342](https://github.com/honojs/middleware/pull/2342) (open); ocache #126 merged 🎉, ocache #127 closed
 - Day 13 (18 Dec 2026): [fastify-http-proxy #512](https://github.com/fastify/fastify-http-proxy/pull/512) (open), [supabase/mcp #750](https://github.com/supabase/mcp/pull/750) (merged); nuxt/content #3975 updated per reporter review
-- Day 14 (19 Dec 2026): [destr #191](https://github.com/unjs/destr/pull/191) (open), [supabase/mcp #753](https://github.com/supabase/mcp/pull/753) (open); nuxt/content #3975 and supabase/mcp #750 merged 🎉
-- Day 15 (20 Dec 2026): [supabase/mcp #757](https://github.com/supabase/mcp/pull/757) (open), [fastify-rate-limit #484](https://github.com/fastify/fastify-rate-limit/pull/484) (open); honojs/middleware #2342 closed as duplicate
+- Day 14 (19 Dec 2026): [destr #191](https://github.com/unjs/destr/pull/191) (open), [supabase/mcp #753](https://github.com/supabase/mcp/pull/753) (closed unmerged 21 Dec); nuxt/content #3975 and supabase/mcp #750 merged 🎉
+- Day 15 (20 Dec 2026): [supabase/mcp #757](https://github.com/supabase/mcp/pull/757) (closed unmerged 21 Dec), [fastify-rate-limit #484](https://github.com/fastify/fastify-rate-limit/pull/484) (merged 21 Dec — merge #8 🎉); honojs/middleware #2342 closed as duplicate
 - Day 16 (21 Dec 2026): [jiti #535](https://github.com/unjs/jiti/pull/535) (open), [node-server #448](https://github.com/honojs/node-server/pull/448) (open), [vercel #17926](https://github.com/vercel/vercel/pull/17926) (open), [fastify-http-proxy #513](https://github.com/fastify/fastify-http-proxy/pull/513) (open), [prisma-cli #493](https://github.com/prisma/prisma-cli/pull/493) (open)
+- Day 17 (22 Dec 2026): [unhead #1208](https://github.com/unjs/unhead/pull/1208) (open), [prisma/web #9219](https://github.com/prisma/web/pull/9219) (open); fastify-rate-limit #484 merged 🎉 (merge #8), supabase/mcp #753 + #757 closed unmerged (assignment-first repo)
 
 ## Backend track
 
@@ -44,3 +45,4 @@ TypeScript + Node.js/Express — basics to advanced. Projects: task-api → note
 - [Day 14](day-014.md) — 19 Dec 2026
 - [Day 15](day-015.md) — 20 Dec 2026
 - [Day 16](day-016.md) — 21 Dec 2026
+- [Day 17](day-017.md) — 22 Dec 2026
