@@ -4,7 +4,7 @@
 
 ## Scoreboard
 
-- PRs submitted: 36 | Merged: 8/100
+- PRs submitted: 40 | Merged: 8/100
 - Day 1 (6 Dec 2026): [nitro #5220](https://github.com/nitrojs/nitro/pull/5220) (merged), [supabase #54703](https://github.com/supabase/supabase/pull/54703) (open)
 - Day 2 (7 Dec 2026): [supabase #54751](https://github.com/supabase/supabase/pull/54751) (open), [supabase #54752](https://github.com/supabase/supabase/pull/54752) (open)
 - Day 3 (8 Dec 2026): [pro-components #9825](https://github.com/ant-design/pro-components/pull/9825) (merged)
@@ -24,6 +24,7 @@
 - Day 17 (22 Dec 2026): [unhead #1208](https://github.com/unjs/unhead/pull/1208) (open), [prisma/web #9219](https://github.com/prisma/web/pull/9219) (open); fastify-rate-limit #484 merged 🎉 (merge #8), supabase/mcp #753 + #757 closed unmerged (assignment-first repo)
 - Day 18 (23 Dec 2026): [ant-design #60265](https://github.com/ant-design/ant-design/pull/60265) (open), [h3 #1757](https://github.com/h3js/h3/pull/1757) (open), [unhead #1213](https://github.com/unjs/unhead/pull/1213) (open), [vercel/chat #1380](https://github.com/vercel/chat/pull/1380) (open), [TanStack/router #9358](https://github.com/TanStack/router/pull/9358) (open)
 
+- Day 19 (24 Dec 2026): [resumable-stream #63](https://github.com/vercel/resumable-stream/pull/63) (open), [node-fetch-native #172](https://github.com/unjs/node-fetch-native/pull/172) (open), [expressjs.com #2653](https://github.com/expressjs/expressjs.com/pull/2653) (open), [storybook #38458](https://github.com/storybookjs/storybook/pull/38458) (open) — 4/5, hono PR creation restricted + table issue taken
 ## Backend track
 
 TypeScript + Node.js/Express — basics to advanced. Projects: task-api → notes-api → chat-api → shop-backend → saas-backend.
