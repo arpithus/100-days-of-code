@@ -50,4 +50,6 @@ TypeScript + Node.js/Express — basics to advanced. Projects: task-api → note
 - [Day 15](day-015.md) — 20 Dec 2026
 - [Day 16](day-016.md) — 21 Dec 2026
 - [Day 17](day-017.md) — 22 Dec 2026
-- [Day 18](day-018.md) — 23 Dec 2026
+- [Day 18](day-018.md)— 23 Dec 2026
+- [Day 19](day-019.md)— 24 Dec 2026
+- [Day 20](day-020.md)— 25 Dec 2026
