@@ -4,7 +4,7 @@
 
 ## Scoreboard
 
-- PRs submitted: 42 | Merged: 8/100
+- PRs submitted: 45 | Merged: 8/100
 - Day 1 (6 Dec 2026): [nitro #5220](https://github.com/nitrojs/nitro/pull/5220) (merged), [supabase #54703](https://github.com/supabase/supabase/pull/54703) (open)
 - Day 2 (7 Dec 2026): [supabase #54751](https://github.com/supabase/supabase/pull/54751) (open), [supabase #54752](https://github.com/supabase/supabase/pull/54752) (open)
 - Day 3 (8 Dec 2026): [pro-components #9825](https://github.com/ant-design/pro-components/pull/9825) (merged)
@@ -26,6 +26,7 @@
 
 - Day 19 (24 Dec 2026): [resumable-stream #63](https://github.com/vercel/resumable-stream/pull/63) (open), [node-fetch-native #172](https://github.com/unjs/node-fetch-native/pull/172) (open), [expressjs.com #2653](https://github.com/expressjs/expressjs.com/pull/2653) (open), [storybook #38458](https://github.com/storybookjs/storybook/pull/38458) (open) — 4/5, hono PR creation restricted + table issue taken
 - Day 20 (25 Dec 2026): [vercel/chat #1394](https://github.com/vercel/chat/pull/1394) (open), [babel #18995](https://github.com/babel/babel/pull/18995) (open)
+- Day 21 (26 Dec 2026): [pnpm.io #1009](https://github.com/pnpm/pnpm.io/pull/1009) (open), [capacitor #8842](https://github.com/ionic-team/capacitor/pull/8842) (open), [typescript-eslint #13475](https://github.com/typescript-eslint/typescript-eslint/pull/13475) (open) — 3/5, quality gate; vercel/chat #1380/#1394 + babel #18995 closed unmerged
 
 ## Backend track
 
@@ -53,3 +54,4 @@ TypeScript + Node.js/Express — basics to advanced. Projects: task-api → note
 - [Day 18](day-018.md)— 23 Dec 2026
 - [Day 19](day-019.md)— 24 Dec 2026
 - [Day 20](day-020.md)— 25 Dec 2026
+- [Day 21](day-021.md) — 26 Dec 2026
