@@ -4,7 +4,7 @@
 
 ## Scoreboard
 
-- PRs submitted: 49 | Merged: 8/100
+- PRs submitted: 51 | Merged: 8/100
 - Day 1 (6 Dec 2026): [nitro #5220](https://github.com/nitrojs/nitro/pull/5220) (merged), [supabase #54703](https://github.com/supabase/supabase/pull/54703) (open)
 - Day 2 (7 Dec 2026): [supabase #54751](https://github.com/supabase/supabase/pull/54751) (open), [supabase #54752](https://github.com/supabase/supabase/pull/54752) (open)
 - Day 3 (8 Dec 2026): [pro-components #9825](https://github.com/ant-design/pro-components/pull/9825) (merged)
@@ -30,6 +30,7 @@
 
 - Day 22 (27 Dec 2026): [confbox #124](https://github.com/unjs/confbox/pull/124) (open), [knitwork #160](https://github.com/unjs/knitwork/pull/160) (open), [giget #293](https://github.com/unjs/giget/pull/293) (open); typescript-eslint #13475 closed unmerged
 - Day 23 (28 Dec 2026): [expressjs.com #2662](https://github.com/expressjs/expressjs.com/pull/2662) (open) — 1 PR, quality gate (hunted ~35 repos, nearly everything already PR'd)
+- Day 24 (29 Dec 2026): [knitwork #165](https://github.com/unjs/knitwork/pull/165) (open), [Chart.js #12823](https://github.com/chartjs/Chart.js/pull/12823) (open) — 1 Tier 1 + 1 Tier 2, quality gate; capacitor #8842 review addressed
 
 ## Backend track
 
@@ -60,3 +61,4 @@ TypeScript + Node.js/Express — basics to advanced. Projects: task-api → note
 - [Day 21](day-021.md) — 26 Dec 2026
 - [Day 22](day-022.md) — 27 Dec 2026
 - [Day 23](day-023.md) — 28 Dec 2026
+- [Day 24](day-024.md) — 29 Dec 2026
