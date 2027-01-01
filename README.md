@@ -4,7 +4,7 @@
 
 ## Scoreboard
 
-- PRs submitted: 57 | Merged: 12/100
+- PRs submitted: 60 | Merged: 13/100
 - Day 1 (6 Dec 2026): [nitro #5220](https://github.com/nitrojs/nitro/pull/5220) (merged), [supabase #54703](https://github.com/supabase/supabase/pull/54703) (open)
 - Day 2 (7 Dec 2026): [supabase #54751](https://github.com/supabase/supabase/pull/54751) (open), [supabase #54752](https://github.com/supabase/supabase/pull/54752) (open)
 - Day 3 (8 Dec 2026): [pro-components #9825](https://github.com/ant-design/pro-components/pull/9825) (merged)
@@ -33,6 +33,7 @@
 - Day 24 (29 Dec 2026): [knitwork #165](https://github.com/unjs/knitwork/pull/165) (open), [Chart.js #12823](https://github.com/chartjs/Chart.js/pull/12823) (open) — 1 Tier 1 + 1 Tier 2, quality gate; capacitor #8842 review addressed
 - Day 25 (30 Dec 2026): [knitwork #170](https://github.com/unjs/knitwork/pull/170) (open), [cookie-es #118](https://github.com/unjs/cookie-es/pull/118) (open), [jiti #543](https://github.com/unjs/jiti/pull/543) (open), [pro-components #9865](https://github.com/ant-design/pro-components/pull/9865) (open) — 4 Tier 1, quality gate; notes-api phase 2 complete
 - Day 26 (31 Dec 2026): [ipx #355](https://github.com/unjs/ipx/pull/355) (open), [ohash #221](https://github.com/unjs/ohash/pull/221) (open) — 2 Tier 1, quality gate; pro-components #9865, fastify-http-proxy #512 + #513, Chart.js #12823 merged 🎉 (12/100); chat-api phase 3 started
+- Day 27 (1 Jan 2027): [nitro-v2 #84](https://github.com/nitrojs/nitro-v2/pull/84) (open), [httpxy #206](https://github.com/unjs/httpxy/pull/206) (open), [Chart.js #12945](https://github.com/chartjs/Chart.js/pull/12945) (open) — 2 Tier 1 + 1 Tier 2; node-server #448 merged 🎉 (13/100); chat-api WebSocket server + heartbeat
 
 ## Backend track
 
@@ -64,3 +65,6 @@ TypeScript + Node.js/Express — basics to advanced. Projects: task-api → note
 - [Day 22](day-022.md) — 27 Dec 2026
 - [Day 23](day-023.md) — 28 Dec 2026
 - [Day 24](day-024.md) — 29 Dec 2026
+- [Day 25](day-025.md) — 30 Dec 2026
+- [Day 26](day-026.md) — 31 Dec 2026
+- [Day 27](day-027.md) — 1 Jan 2027
