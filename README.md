@@ -4,7 +4,7 @@
 
 ## Scoreboard
 
-- PRs submitted: 60 | Merged: 13/100
+- PRs submitted: 62 | Merged: 13/100
 - Day 1 (6 Dec 2026): [nitro #5220](https://github.com/nitrojs/nitro/pull/5220) (merged), [supabase #54703](https://github.com/supabase/supabase/pull/54703) (open)
 - Day 2 (7 Dec 2026): [supabase #54751](https://github.com/supabase/supabase/pull/54751) (open), [supabase #54752](https://github.com/supabase/supabase/pull/54752) (open)
 - Day 3 (8 Dec 2026): [pro-components #9825](https://github.com/ant-design/pro-components/pull/9825) (merged)
@@ -34,6 +34,7 @@
 - Day 25 (30 Dec 2026): [knitwork #170](https://github.com/unjs/knitwork/pull/170) (open), [cookie-es #118](https://github.com/unjs/cookie-es/pull/118) (open), [jiti #543](https://github.com/unjs/jiti/pull/543) (open), [pro-components #9865](https://github.com/ant-design/pro-components/pull/9865) (open) — 4 Tier 1, quality gate; notes-api phase 2 complete
 - Day 26 (31 Dec 2026): [ipx #355](https://github.com/unjs/ipx/pull/355) (open), [ohash #221](https://github.com/unjs/ohash/pull/221) (open) — 2 Tier 1, quality gate; pro-components #9865, fastify-http-proxy #512 + #513, Chart.js #12823 merged 🎉 (12/100); chat-api phase 3 started
 - Day 27 (1 Jan 2027): [nitro-v2 #84](https://github.com/nitrojs/nitro-v2/pull/84) (open), [httpxy #206](https://github.com/unjs/httpxy/pull/206) (open), [Chart.js #12945](https://github.com/chartjs/Chart.js/pull/12945) (open) — 2 Tier 1 + 1 Tier 2; node-server #448 merged 🎉 (13/100); chat-api WebSocket server + heartbeat
+- Day 28 (2 Jan 2027): [destr #203](https://github.com/unjs/destr/pull/203) (open), [jiti #544](https://github.com/unjs/jiti/pull/544) (open) — 2 Tier 1, quality gate; chat-api rooms
 
 ## Backend track
 
